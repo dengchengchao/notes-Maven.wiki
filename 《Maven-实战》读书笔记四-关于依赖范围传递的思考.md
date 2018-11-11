@@ -5,7 +5,7 @@
  
 
 
-  - 丨| compile 丨|test 丨|provided 丨|runtime
+ \- | compile |test |provided |runtime
 ---|---|---|---|---|
 compile |compile|-|-|runtime
 test  | test|-|-|test
